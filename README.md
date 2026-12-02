@@ -9,12 +9,12 @@ maps of phenotype-associated tissue niches. These maps support downstream surviv
 validation and spatial analyses of niche composition, co-localization and cellular
 organization across two- and three-dimensional tissues.
 
-![MAPPER overview](https://canpingtyporaimages.oss-cn-hongkong.aliyuncs.com/20261121140016_5lsHYz_image-20261121140001900.png)
+![image-20261201191124551](https://canpingtyporaimages.oss-cn-hongkong.aliyuncs.com/20261201191146_TbOMh9_image-20261201191124551.png)
 
 The same frozen teacher supports two phenotype types:
 
 - **survival** — a Cox teacher trained on a bulk cohort with time + event labels
-  (e.g. TCGA PFI/OS, SU2C OS).
+  (e.g. TCGA PFI/OS).
 - **classification** — a teacher trained on a categorical label such as a mutation
   status (e.g. IDH-mut vs IDH-wt) or treatment response.
 
@@ -47,8 +47,7 @@ macOS and Windows.
 | lifelines | 0.30 |
 
 MAPPER depends on `torch` (teacher MLP, objective functions, and the GraphVAE
-denoiser). Newer or slightly older versions of the scientific stack generally work;
-the table records the exact versions behind the paper.
+denoiser). 
 
 ---
 
