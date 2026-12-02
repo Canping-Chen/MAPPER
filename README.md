@@ -24,7 +24,7 @@ The same frozen teacher supports two phenotype types:
 
 ### Hardware requirements
 
-MAPPER runs on CPU. A CUDA GPU is recommended only for the optional GraphVAE denoiser.
+
 The reference machine had **64 GB RAM** and an **RTX 4090 Laptop GPU (16 GB VRAM)**.
 
 ### Software requirements
@@ -95,7 +95,6 @@ single calibrated run, pass `section_key="sample_id"`.
 ## Examples & Tutorials
 
 Three runnable notebooks under [`example/`](example/) cover the main usage patterns.
-Each begins with a `0. Installation` cell and runs end to end.
 
 | notebook | what it shows | data |
 |---|---|---|
